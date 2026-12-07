@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="C4 Level 2 — контейнерлер" id="09-c4-container">
+    <mxGraphModel page="1" pageWidth="1200" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="C4 Level 2 — контейнерлер" style="text;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#153d2d">
+          <mxGeometry as="geometry" x="24" y="10" width="1100" height="34" />
+        </mxCell>
+        <mxCell id="scope" parent="1" vertex="1" value="Себет 15 жүйесінің шекарасы" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#fbfcf7;rounded=0;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;">
+          <mxGeometry as="geometry" x="185" y="70" width="887" height="501" />
+        </mxCell>
+        <mxCell id="people" parent="1" vertex="1" value="Үш рөл" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#d4f17b;rounded=1;fillColor=#d4f17b;">
+          <mxGeometry as="geometry" x="15" y="160" width="161" height="67" />
+        </mxCell>
+        <mxCell id="web" parent="1" vertex="1" value="Клиент&#10;HTML · CSS · JavaScript" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="254" y="140" width="330" height="96" />
+        </mxCell>
+        <mxCell id="api" parent="1" vertex="1" value="Сервер&#10;Python HTTP + Store" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="665" y="306" width="333" height="96" />
+        </mxCell>
+        <mxCell id="db" parent="1" vertex="1" value="SQLite&#10;10 кесте және журнал" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;shape=cylinder3;">
+          <mxGeometry as="geometry" x="262" y="435" width="306" height="92" />
+        </mxCell>
+        <mxCell id="external" parent="1" vertex="1" value="Сыртқы карта немесе push&#10;Жоспарланған интеграция" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="664" y="615" width="326" height="68" />
+        </mxCell>
+        <mxCell id="e0" parent="1" edge="1" source="people" target="web" value="Браузер" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" parent="1" edge="1" source="web" target="api" value="HTTP / JSON" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" parent="1" edge="1" source="api" target="db" value="FK / SQL транзакциясы" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" parent="1" edge="1" source="api" target="external" value="Жоспар" style="endArrow=block;endFill=1;dashed=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="C4 Level 1 — жүйенің контексі" id="08-c4-context">
+    <mxGraphModel page="1" pageWidth="1200" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="C4 Level 1 — жүйенің контексі" style="text;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#153d2d">
+          <mxGeometry as="geometry" x="24" y="10" width="1100" height="34" />
+        </mxCell>
+        <mxCell id="buyer" parent="1" vertex="1" value="Сатып алушы" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#d4f17b;rounded=1;fillColor=#d4f17b;">
+          <mxGeometry as="geometry" x="45" y="105" width="240" height="72" />
+        </mxCell>
+        <mxCell id="picker" parent="1" vertex="1" value="Жинаушы" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#d4f17b;rounded=1;fillColor=#d4f17b;">
+          <mxGeometry as="geometry" x="466" y="105" width="240" height="72" />
+        </mxCell>
+        <mxCell id="courier" parent="1" vertex="1" value="Курьер" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#d4f17b;rounded=1;fillColor=#d4f17b;">
+          <mxGeometry as="geometry" x="883" y="105" width="240" height="72" />
+        </mxCell>
+        <mxCell id="system" parent="1" vertex="1" value="Себет 15&#10;Тапсырыс, алмастыру және маршрут" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="375" y="326" width="450" height="116" />
+        </mxCell>
+        <mxCell id="future" parent="1" vertex="1" value="Карта / хабарлама провайдері&#10;Өндірістік нұсқаға жоспар" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="414" y="558" width="370" height="86" />
+        </mxCell>
+        <mxCell id="e0" parent="1" edge="1" source="buyer" target="system" value="Тапсырыс / келісім" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" parent="1" edge="1" source="picker" target="system" value="Қоймадағы жағдай" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" parent="1" edge="1" source="courier" target="system" value="Бағыттың нүктесі" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" parent="1" edge="1" source="system" target="future" value="Жоспарланған" style="endArrow=block;endFill=1;dashed=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

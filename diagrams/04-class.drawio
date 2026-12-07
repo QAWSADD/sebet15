@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="UML Class — домен және алмастыру стратегиясы" id="04-class">
+    <mxGraphModel page="1" pageWidth="1200" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="UML Class — домен және алмастыру стратегиясы" style="text;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#153d2d">
+          <mxGeometry as="geometry" x="24" y="10" width="1100" height="34" />
+        </mxCell>
+        <mxCell id="User" parent="1" vertex="1" value="User&#10;id, name, role&#10;+ canAct()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="32" y="65" width="220" height="88" />
+        </mxCell>
+        <mxCell id="Buyer" parent="1" vertex="1" value="Buyer&#10;assignedAddress&#10;+ confirmOffer()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="328" y="65" width="220" height="88" />
+        </mxCell>
+        <mxCell id="Picker" parent="1" vertex="1" value="Picker&#10;queue&#10;+ markMissing()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="624" y="65" width="220" height="88" />
+        </mxCell>
+        <mxCell id="Courier" parent="1" vertex="1" value="Courier&#10;routeStep&#10;+ advance()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="920" y="65" width="220" height="88" />
+        </mxCell>
+        <mxCell id="Address" parent="1" vertex="1" value="Address&#10;id, buyerId, label&#10;+ belongsTo()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="32" y="227" width="220" height="88" />
+        </mxCell>
+        <mxCell id="Order" parent="1" vertex="1" value="Order&#10;id, status&#10;+ finishPicking()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="328" y="227" width="220" height="88" />
+        </mxCell>
+        <mxCell id="OrderLine" parent="1" vertex="1" value="OrderLine&#10;quantity, originalPrice&#10;+ lineTotal()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="624" y="227" width="220" height="88" />
+        </mxCell>
+        <mxCell id="Product" parent="1" vertex="1" value="Product&#10;categoryId, pack, price&#10;+ samePack()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="920" y="227" width="220" height="88" />
+        </mxCell>
+        <mxCell id="OrderEvent" parent="1" vertex="1" value="OrderEvent&#10;actorId, action, time&#10;+ record()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="32" y="389" width="220" height="88" />
+        </mxCell>
+        <mxCell id="DeliveryPosition" parent="1" vertex="1" value="DeliveryPosition&#10;step, recordedAt&#10;+ append()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="328" y="389" width="220" height="88" />
+        </mxCell>
+        <mxCell id="ReplacementOffer" parent="1" vertex="1" value="ReplacementOffer&#10;price, status&#10;+ resolve()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="624" y="389" width="220" height="88" />
+        </mxCell>
+        <mxCell id="Inventory" parent="1" vertex="1" value="Inventory&#10;productId, available&#10;+ reserve()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="920" y="389" width="220" height="88" />
+        </mxCell>
+        <mxCell id="Store" parent="1" vertex="1" value="Store&#10;database, strategy&#10;+ reportMissing()" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="32" y="551" width="220" height="88" />
+        </mxCell>
+        <mxCell id="ReplacementStrategy" parent="1" vertex="1" value="ReplacementStrategy&#10;«interface»&#10;+ choose(original, pool)" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="328" y="551" width="220" height="88" />
+        </mxCell>
+        <mxCell id="ClosestPrice" parent="1" vertex="1" value="ClosestPrice&#10;+ choose(original, pool)" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=0;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="624" y="551" width="220" height="88" />
+        </mxCell>
+        <mxCell id="e0" parent="1" edge="1" source="Buyer" target="User" value="" style="endArrow=block;endFill=0;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" parent="1" edge="1" source="Picker" target="User" value="" style="endArrow=block;endFill=0;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" parent="1" edge="1" source="Courier" target="User" value="" style="endArrow=block;endFill=0;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" parent="1" edge="1" source="Buyer" target="Address" value="1 : 0..*" style="startArrow=diamond;startFill=0;endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" parent="1" edge="1" source="Buyer" target="Order" value="1 : 0..*" style="endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" parent="1" edge="1" source="Order" target="OrderLine" value="1 : 1..*" style="startArrow=diamond;startFill=1;endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" parent="1" edge="1" source="Order" target="OrderEvent" value="1 : 0..*" style="startArrow=diamond;startFill=1;endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" parent="1" edge="1" source="Order" target="DeliveryPosition" value="1 : 0..4" style="startArrow=diamond;startFill=1;endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" parent="1" edge="1" source="OrderLine" target="Product" value="* : 1" style="endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" parent="1" edge="1" source="OrderLine" target="ReplacementOffer" value="1 : 0..*" style="startArrow=diamond;startFill=1;endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" parent="1" edge="1" source="Product" target="Inventory" value="1 : 1" style="endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" parent="1" edge="1" source="Store" target="ReplacementStrategy" value="1 : 1" style="startArrow=diamond;startFill=0;endArrow=none;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" parent="1" edge="1" source="ClosestPrice" target="ReplacementStrategy" value="realizes" style="endArrow=block;endFill=0;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

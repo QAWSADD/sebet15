@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+~$*
+*.log
+db/*.sqlite
+!db/sebet15.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal

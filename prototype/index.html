@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Себет 15 — доставка продуктов</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="shell header">
+    <button class="brand" type="button" data-action="home">Себет 15</button>
+    <nav aria-label="Разделы" id="navigation"></nav>
+    <label class="role">Роль
+      <select id="role" aria-label="Роль">
+        <option value="buyer">Покупатель</option>
+        <option value="picker">Сборщик</option>
+        <option value="courier">Курьер</option>
+      </select>
+    </label>
+  </header>
+  <main id="screen" class="shell" tabindex="-1"><p>Загружаем каталог…</p></main>
+  <p class="shell notice" id="notice" role="status" aria-live="polite" hidden></p>
+  <footer class="shell footer">Учебный прототип • Товары, адреса и движение курьера смоделированы</footer>
+</body>
+</html>

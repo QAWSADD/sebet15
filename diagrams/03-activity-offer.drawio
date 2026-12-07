@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="UML Activity — тауарды алмастыру" id="03-activity-offer">
+    <mxGraphModel page="1" pageWidth="1200" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="UML Activity — тауарды алмастыру" style="text;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#153d2d">
+          <mxGeometry as="geometry" x="24" y="10" width="1100" height="34" />
+        </mxCell>
+        <mxCell id="lane0" parent="1" vertex="1" value="Жинаушы" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#fbfcf7;rounded=0;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;">
+          <mxGeometry as="geometry" x="22" y="49" width="378" height="640" />
+        </mxCell>
+        <mxCell id="lane1" parent="1" vertex="1" value="Жүйе" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#fbfcf7;rounded=0;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;">
+          <mxGeometry as="geometry" x="412" y="49" width="378" height="640" />
+        </mxCell>
+        <mxCell id="lane2" parent="1" vertex="1" value="Сатып алушы" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#fbfcf7;rounded=0;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;">
+          <mxGeometry as="geometry" x="802" y="49" width="378" height="640" />
+        </mxCell>
+        <mxCell id="missing" parent="1" vertex="1" value="Тауар жоқ деп белгілеу" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="46" y="90" width="330" height="60" />
+        </mxCell>
+        <mxCell id="select" parent="1" vertex="1" value="Сәйкес баламаны іздеу" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="436" y="90" width="330" height="60" />
+        </mxCell>
+        <mxCell id="match" parent="1" vertex="1" value="Баламасы бар ма?" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rhombus;">
+          <mxGeometry as="geometry" x="436" y="195" width="330" height="60" />
+        </mxCell>
+        <mxCell id="none" parent="1" vertex="1" value="Позицияны алып тастауды ұсыну" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="46" y="300" width="330" height="60" />
+        </mxCell>
+        <mxCell id="offer" parent="1" vertex="1" value="Екі баға мен айырманы көрсету" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="826" y="300" width="330" height="60" />
+        </mxCell>
+        <mxCell id="reply" parent="1" vertex="1" value="Қабылдай ма?" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rhombus;">
+          <mxGeometry as="geometry" x="826" y="405" width="330" height="60" />
+        </mxCell>
+        <mxCell id="reserve" parent="1" vertex="1" value="Қалдықты қайта тексеру" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="436" y="405" width="330" height="60" />
+        </mxCell>
+        <mxCell id="drop" parent="1" vertex="1" value="Позицияны алып тастау" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="826" y="510" width="330" height="60" />
+        </mxCell>
+        <mxCell id="conflict" parent="1" vertex="1" value="409: балама таусылды" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="46" y="510" width="330" height="60" />
+        </mxCell>
+        <mxCell id="save" parent="1" vertex="1" value="Нәтижені және соманы сақтау" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="436" y="615" width="330" height="60" />
+        </mxCell>
+        <mxCell id="end" parent="1" vertex="1" value="Тапсырысты жалғастыру / жабу" style="whiteSpace=wrap;html=0;fontColor=#153d2d;fontSize=17;strokeColor=#5d806d;fillColor=#eff5e9;rounded=1;">
+          <mxGeometry as="geometry" x="826" y="615" width="330" height="60" />
+        </mxCell>
+        <mxCell id="e0" parent="1" edge="1" source="missing" target="select" value="" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" parent="1" edge="1" source="select" target="match" value="" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" parent="1" edge="1" source="match" target="offer" value="иә" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" parent="1" edge="1" source="match" target="none" value="жоқ" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" parent="1" edge="1" source="none" target="drop" value="" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" parent="1" edge="1" source="offer" target="reply" value="" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" parent="1" edge="1" source="reply" target="reserve" value="иә" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" parent="1" edge="1" source="reply" target="drop" value="жоқ" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" parent="1" edge="1" source="reserve" target="conflict" value="қалдық 0" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" parent="1" edge="1" source="reserve" target="save" value="жеткілікті" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" parent="1" edge="1" source="conflict" target="drop" value="" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" parent="1" edge="1" source="drop" target="save" value="" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" parent="1" edge="1" source="save" target="end" value="" style="endArrow=block;endFill=1;html=0;fontSize=14;strokeWidth=1.4;strokeColor=#5d806d;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
